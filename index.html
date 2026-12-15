@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pocket Ledger privacy policy</title>
+<style>
+body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+       color: #1b1f1f; background: #f4fbfa; margin: 0; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 1.8rem; line-height: 1.25; color: #00696b; margin: 0 0 1rem; }
+h2 { font-size: 1.3rem; margin: 2rem 0 .5rem; }
+h3 { font-size: 1.1rem; margin: 1.5rem 0 .25rem; }
+table { border-collapse: collapse; width: 100%; margin: .5rem 0; }
+th, td { text-align: left; vertical-align: top; padding: .5rem; border-bottom: 1px solid #c4d0cf; }
+th { background: #e3eeed; }
+a { color: #00696b; }
+.meta p { margin: 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Pocket Ledger privacy policy</h1>
+<div class="meta"><p><strong>Effective date:</strong> 15 December 2026</p><p><strong>Developer:</strong> DoodleByte</p><p><strong>Contact:</strong> <a href="mailto:doodlebyte.dev@gmail.com">doodlebyte.dev@gmail.com</a></p></div>
+<p>Pocket Ledger is an invoicing and bookkeeping app for small businesses. This policy explains what happens to the information you put into it.</p>
+<h2>The short version</h2>
+<ul><li><strong>Everything you enter stays on your phone.</strong> We have no server, and we never receive your business records, your customers' details or anything else you type into the app.</li><li><strong>No ads, no analytics, no tracking, no crash reporting.</strong></li><li><strong>The app goes online only when you ask it to:</strong> to back up to a cloud drive you connect yourself, or to send an email from a mail account you set up yourself.</li></ul>
+<h2>Information stored on your phone</h2>
+<p>The app keeps your organization's records on your phone: customers, items, quotes, invoices, payments, subscriptions, expenses, receipt photos, time entries, reports and settings. These are kept in the app's private storage, which other apps can't read, protected by the phone's own storage encryption.</p>
+<ul><li><strong>Unlocking:</strong> the app is protected by a PIN, and optionally your fingerprint or face. Fingerprint and face checks are done by Android itself: the app never sees or stores them.</li><li><strong>Android's own backup is switched off</strong> for this app, so your records are not copied to Google's device backup.</li><li><strong>Diagnostic logs</strong> are kept on the phone to help fix problems. They never contain passwords, sign-in tokens, card or bank details, or customer data, and the app never sends them anywhere.</li><li><strong>Deleting your data:</strong> deleting an organization in the app, or uninstalling the app, removes its records from your phone.</li></ul>
+<h2>When the app uses the internet</h2>
+<p>The app needs the internet permission for two features. Both are off until you turn them on.</p>
+<h3>Cloud backup (optional)</h3>
+<p>If you connect Google Drive, Microsoft OneDrive or Dropbox, the app uploads backup files <strong>directly from your phone to your own account</strong> with that service. We never receive or see them.</p>
+<ul><li><strong>What is uploaded:</strong> the backup file, and a small description file with the organization's name, your phone's name, the app version and the date. The description file never contains customer data.</li><li><strong>Encryption:</strong> backups are encrypted with a passphrase you choose, unless you turn that off. Without your passphrase, nobody can read an encrypted backup, including the drive provider and us.</li><li><strong>Signing in:</strong> you sign in on the provider's own page, in your phone's browser or Google's own sign-in screen. The app never sees your drive password. Its sign-in token is stored on your phone, encrypted with the Android Keystore, and used only with that provider.</li><li><strong>Disconnecting</strong> in the app removes the token from your phone and, where the provider allows it, cancels the app's access.</li><li>Your use of each drive is governed by that provider's own terms and privacy policy.</li></ul>
+<h3>Email (optional)</h3>
+<p>If you enter your own email account details in Settings → Email, the app sends the messages you choose (invoices, quotes, receipts, reminders) <strong>directly from your phone to your mail server</strong>, which delivers them to your customer. Nothing passes through us.</p>
+<ul><li>The message contains what you would send your customer anyway: the text, their email address and the PDF.</li><li>Your mail password is stored on your phone, encrypted with the Android Keystore, and sent only to your mail server, over an encrypted connection.</li><li>Automatic sending of reminders and renewal invoices happens only if you turn it on.</li></ul>
+<h2>Sharing</h2>
+<p>The app shares a file, such as an invoice PDF or a report, only when you tap Share and choose where it goes. What happens next is up to the app you pick.</p>
+<h2>Permissions</h2>
+<table><tr><th>Permission</th><th>Why the app asks for it</th></tr><tr><td>Internet, network state</td><td>Cloud backup and email, as above, only after you turn them on.</td></tr><tr><td>Biometrics</td><td>Unlocking with your fingerprint or face, if you choose to.</td></tr><tr><td>Camera</td><td>Photographing receipts and scanning QR codes or barcodes. Asked for the first time you open the camera. Receipt text and codes are read on the phone.</td></tr><tr><td>Notifications</td><td>Reminders, overdue alerts and backup alerts. Asked for only when you turn notifications on.</td></tr><tr><td>Bluetooth, and location on Android 11 and older</td><td>Finding and printing to a Bluetooth receipt printer. Android 11 and older require location access to search for Bluetooth devices. The app never uses or stores your location.</td></tr><tr><td>Run at start-up, keep awake, foreground service</td><td>Running scheduled jobs in the background, such as renewal invoices, reminders and automatic backups.</td></tr></table>
+<p>The app doesn't need permission to read your contacts or photos. When you pick a contact or a photo, Android's own picker hands the app only the one you choose.</p>
+<p>Reading the text on receipt photos uses Google's ML Kit, which runs entirely on the phone. Its usage reporting is switched off in this app.</p>
+<h2>Children</h2>
+<p>Pocket Ledger is a business tool and isn't directed at children under 13. We don't knowingly collect information from anyone, including children.</p>
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be posted at this address with a new effective date. Changes that affect what leaves your phone will also be explained in the app's release notes.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:doodlebyte.dev@gmail.com">doodlebyte.dev@gmail.com</a>.</p>
+</main>
+</body>
+</html>
