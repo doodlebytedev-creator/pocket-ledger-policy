@@ -23,12 +23,12 @@ a { color: #00696b; }
 <h1>Pocket Ledger privacy policy</h1>
 <div class="meta"><p><strong>Effective date:</strong> 15 December 2026</p><p><strong>Developer:</strong> DoodleByte</p><p><strong>Contact:</strong> <a href="mailto:doodlebyte.dev@gmail.com">doodlebyte.dev@gmail.com</a></p></div>
 <p>Pocket Ledger is an invoicing and bookkeeping app for small businesses. This policy explains what happens to the information you put into it.</p>
-<h2>The short version</h2>
+<h2 id="the-short-version">The short version</h2>
 <ul><li><strong>Everything you enter stays on your phone.</strong> We have no server, and we never receive your business records, your customers' details or anything else you type into the app.</li><li><strong>No ads, no analytics, no tracking, no crash reporting.</strong></li><li><strong>The app goes online only when you ask it to:</strong> to back up to a cloud drive you connect yourself, or to send an email from a mail account you set up yourself.</li></ul>
-<h2>Information stored on your phone</h2>
+<h2 id="information-stored-on-your-phone">Information stored on your phone</h2>
 <p>The app keeps your organization's records on your phone: customers, items, quotes, invoices, payments, subscriptions, expenses, receipt photos, time entries, reports and settings. These are kept in the app's private storage, which other apps can't read, protected by the phone's own storage encryption.</p>
-<ul><li><strong>Unlocking:</strong> the app is protected by a PIN, and optionally your fingerprint or face. Fingerprint and face checks are done by Android itself: the app never sees or stores them.</li><li><strong>Android's own backup is switched off</strong> for this app, so your records are not copied to Google's device backup.</li><li><strong>Diagnostic logs</strong> are kept on the phone to help fix problems. They never contain passwords, sign-in tokens, card or bank details, or customer data, and the app never sends them anywhere.</li><li><strong>Deleting your data:</strong> deleting an organization in the app, or uninstalling the app, removes its records from your phone.</li></ul>
-<h2>When the app uses the internet</h2>
+<ul><li><strong>Unlocking:</strong> the app is protected by a PIN, and optionally your fingerprint or face. Fingerprint and face checks are done by Android itself: the app never sees or stores them.</li><li><strong>Android's own backup is switched off</strong> for this app, so your records are not copied to Google's device backup.</li><li><strong>Diagnostic logs</strong> are kept on the phone to help fix problems. They never contain passwords, sign-in tokens, card or bank details, or customer data, and the app never sends them anywhere.</li><li><strong>Deleting your data:</strong> see <a href="#deleting-your-data">Deleting your data</a> below.</li></ul>
+<h2 id="when-the-app-uses-the-internet">When the app uses the internet</h2>
 <p>The app needs the internet permission for two features. Both are off until you turn them on.</p>
 <h3>Cloud backup (optional)</h3>
 <p>If you connect Google Drive, Microsoft OneDrive or Dropbox, the app uploads backup files <strong>directly from your phone to your own account</strong> with that service. We never receive or see them.</p>
@@ -36,17 +36,21 @@ a { color: #00696b; }
 <h3>Email (optional)</h3>
 <p>If you enter your own email account details in Settings → Email, the app sends the messages you choose (invoices, quotes, receipts, reminders) <strong>directly from your phone to your mail server</strong>, which delivers them to your customer. Nothing passes through us.</p>
 <ul><li>The message contains what you would send your customer anyway: the text, their email address and the PDF.</li><li>Your mail password is stored on your phone, encrypted with the Android Keystore, and sent only to your mail server, over an encrypted connection.</li><li>Automatic sending of reminders and renewal invoices happens only if you turn it on.</li></ul>
-<h2>Sharing</h2>
+<h2 id="sharing">Sharing</h2>
 <p>The app shares a file, such as an invoice PDF or a report, only when you tap Share and choose where it goes. What happens next is up to the app you pick.</p>
-<h2>Permissions</h2>
+<h2 id="permissions">Permissions</h2>
 <table><tr><th>Permission</th><th>Why the app asks for it</th></tr><tr><td>Internet, network state</td><td>Cloud backup and email, as above, only after you turn them on.</td></tr><tr><td>Biometrics</td><td>Unlocking with your fingerprint or face, if you choose to.</td></tr><tr><td>Camera</td><td>Photographing receipts and scanning QR codes or barcodes. Asked for the first time you open the camera. Receipt text and codes are read on the phone.</td></tr><tr><td>Notifications</td><td>Reminders, overdue alerts and backup alerts. Asked for only when you turn notifications on.</td></tr><tr><td>Bluetooth, and location on Android 11 and older</td><td>Finding and printing to a Bluetooth receipt printer. Android 11 and older require location access to search for Bluetooth devices. The app never uses or stores your location.</td></tr><tr><td>Run at start-up, keep awake, foreground service</td><td>Running scheduled jobs in the background, such as renewal invoices, reminders and automatic backups.</td></tr></table>
 <p>The app doesn't need permission to read your contacts or photos. When you pick a contact or a photo, Android's own picker hands the app only the one you choose.</p>
 <p>Reading the text on receipt photos uses Google's ML Kit, which runs entirely on the phone. Its usage reporting is switched off in this app.</p>
-<h2>Children</h2>
+<h2 id="deleting-your-data">Deleting your data</h2>
+<p>Pocket Ledger has no accounts and we hold none of your data, so there is nothing for us to delete on our side: everything is on your phone, or in a cloud drive or mail account of your own. You can delete it yourself at any time:</p>
+<ul><li><strong>Everything on your phone:</strong> uninstall Pocket Ledger, or keep it installed and open Android <strong>Settings → Apps → Pocket Ledger → Storage → Clear storage</strong>. This removes every organization, record, photo, backup kept on the phone, and saved sign-in token and password. Android's own backup is switched off for this app, so no copy is left with Google.</li><li><strong>Backups on your phone:</strong> in the app, <strong>Settings → Backups</strong>, open a backup's menu and choose <strong>Delete</strong>.</li><li><strong>Backups in your cloud drive:</strong> in the app, <strong>Settings → Cloud drive backup</strong>, delete a backup from the list; or delete the files in Google Drive, OneDrive or Dropbox directly. Then tap <strong>Disconnect</strong> so the app no longer has access.</li><li><strong>Emails you sent</strong> through your own mail account stay in that account's sent mail, which you manage there.</li></ul>
+<p>If you need help, write to <a href="mailto:doodlebyte.dev@gmail.com">doodlebyte.dev@gmail.com</a>.</p>
+<h2 id="children">Children</h2>
 <p>Pocket Ledger is a business tool and isn't directed at children under 13. We don't knowingly collect information from anyone, including children.</p>
-<h2>Changes to this policy</h2>
+<h2 id="changes-to-this-policy">Changes to this policy</h2>
 <p>If this policy changes, the new version will be posted at this address with a new effective date. Changes that affect what leaves your phone will also be explained in the app's release notes.</p>
-<h2>Contact</h2>
+<h2 id="contact">Contact</h2>
 <p>Questions about this policy: <a href="mailto:doodlebyte.dev@gmail.com">doodlebyte.dev@gmail.com</a>.</p>
 </main>
 </body>
